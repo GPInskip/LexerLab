@@ -1,0 +1,4 @@
+PROGRM Demo
+x = 5
+y = 'ab'
+INTEGER z

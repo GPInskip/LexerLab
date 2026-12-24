@@ -1,0 +1,15 @@
+PROGRAM Demo
+INTEGER a, b, a
+CHARACTER s, t
+INTEGER s
+a = 5 + (b - 12)
+a = c + 1
+s = 'ab' + 'cd'
+t = s
+a = 'x'
+s = 7
+s = a + 1
+b = s + 1
+b = a - 1 + t
+a = a
+END Other

@@ -1,0 +1,9 @@
+PROGRAM Demo
+INTEGER a, b
+a = 1
+) , 5 + + = b
+b = 2
+INTEGER c
+c = 3
+END Demo
+extra tokens here

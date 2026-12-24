@@ -1,0 +1,9 @@
+PROGRAM Demo
+INTEGER a, b, c
+CHARACTER s, t
+a = 5 + (b - 12)
+c = ((a + b) - (c - l))
+s = 'Hello1' + 'World'
+pivo = 'x'
+b = a - c + 7
+END Demon

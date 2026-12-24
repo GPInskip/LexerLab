@@ -1,0 +1,234 @@
+﻿=== ХЕШ-ТАБЛИЦА ЛЕКСЕМ (занято 23 из 1031) ===
+Тип лексемы | Лексема | Индекс в хеш-таблице
+DELIMITER | ( | 40
+DELIMITER | ) | 41
+OPERATOR | + | 43
+DELIMITER | , | 44
+OPERATOR | - | 45
+INT_CONST | 1 | 49
+INT_CONST | 5 | 53
+INT_CONST | 7 | 55
+OPERATOR | = | 61
+IDENTIFIER | a | 97
+IDENTIFIER | b | 98
+IDENTIFIER | c | 99
+IDENTIFIER | s | 115
+IDENTIFIER | t | 116
+KEYWORD | INTEGER | 154
+IDENTIFIER | Demo | 417
+STRING_CONST | 'World' | 493
+INT_CONST | 12 | 538
+KEYWORD | END | 749
+KEYWORD | PROGRAM | 854
+STRING_CONST | 'Hello1' | 900
+KEYWORD | CHARACTER | 967
+STRING_CONST | 'x' | 1029
+
+=== ЛЕКСИЧЕСКИЕ ОШИБКИ (0) ===
+Ошибок не обнаружено.
+
+=== ПОСЛЕДОВАТЕЛЬНОСТЬ ТОКЕНОВ ===
+[1:1] KEYWORD -> 'PROGRAM' (индекс в хеш-таблице: 854)
+[1:9] IDENTIFIER -> 'Demo' (индекс в хеш-таблице: 417)
+[2:1] KEYWORD -> 'INTEGER' (индекс в хеш-таблице: 154)
+[2:9] IDENTIFIER -> 'a' (индекс в хеш-таблице: 97)
+[2:10] DELIMITER -> ',' (индекс в хеш-таблице: 44)
+[2:12] IDENTIFIER -> 'b' (индекс в хеш-таблице: 98)
+[2:13] DELIMITER -> ',' (индекс в хеш-таблице: 44)
+[2:15] IDENTIFIER -> 'c' (индекс в хеш-таблице: 99)
+[3:1] KEYWORD -> 'CHARACTER' (индекс в хеш-таблице: 967)
+[3:11] IDENTIFIER -> 's' (индекс в хеш-таблице: 115)
+[3:12] DELIMITER -> ',' (индекс в хеш-таблице: 44)
+[3:14] IDENTIFIER -> 't' (индекс в хеш-таблице: 116)
+[4:1] IDENTIFIER -> 'a' (индекс в хеш-таблице: 97)
+[4:3] INT_CONST -> '5' (индекс в хеш-таблице: 53)
+[4:5] OPERATOR -> '+' (индекс в хеш-таблице: 43)
+[4:7] DELIMITER -> '(' (индекс в хеш-таблице: 40)
+[4:8] IDENTIFIER -> 'b' (индекс в хеш-таблице: 98)
+[4:10] OPERATOR -> '-' (индекс в хеш-таблице: 45)
+[4:12] INT_CONST -> '12' (индекс в хеш-таблице: 538)
+[4:14] DELIMITER -> ')' (индекс в хеш-таблице: 41)
+[5:1] IDENTIFIER -> 'c' (индекс в хеш-таблице: 99)
+[5:3] OPERATOR -> '=' (индекс в хеш-таблице: 61)
+[5:5] DELIMITER -> '(' (индекс в хеш-таблице: 40)
+[5:6] DELIMITER -> '(' (индекс в хеш-таблице: 40)
+[5:7] IDENTIFIER -> 'a' (индекс в хеш-таблице: 97)
+[5:9] OPERATOR -> '+' (индекс в хеш-таблице: 43)
+[5:11] IDENTIFIER -> 'b' (индекс в хеш-таблице: 98)
+[5:12] DELIMITER -> ')' (индекс в хеш-таблице: 41)
+[5:14] OPERATOR -> '-' (индекс в хеш-таблице: 45)
+[5:16] DELIMITER -> '(' (индекс в хеш-таблице: 40)
+[5:17] IDENTIFIER -> 'c' (индекс в хеш-таблице: 99)
+[5:19] OPERATOR -> '-' (индекс в хеш-таблице: 45)
+[5:21] INT_CONST -> '1' (индекс в хеш-таблице: 49)
+[5:22] DELIMITER -> ')' (индекс в хеш-таблице: 41)
+[5:23] DELIMITER -> ')' (индекс в хеш-таблице: 41)
+[6:1] IDENTIFIER -> 's' (индекс в хеш-таблице: 115)
+[6:3] OPERATOR -> '=' (индекс в хеш-таблице: 61)
+[6:5] STRING_CONST -> ''Hello1'' (индекс в хеш-таблице: 900)
+[6:14] OPERATOR -> '+' (индекс в хеш-таблице: 43)
+[6:16] STRING_CONST -> ''World'' (индекс в хеш-таблице: 493)
+[7:1] IDENTIFIER -> 't' (индекс в хеш-таблице: 116)
+[7:3] OPERATOR -> '=' (индекс в хеш-таблице: 61)
+[7:5] STRING_CONST -> ''x'' (индекс в хеш-таблице: 1029)
+[8:1] IDENTIFIER -> 'b' (индекс в хеш-таблице: 98)
+[8:3] OPERATOR -> '=' (индекс в хеш-таблице: 61)
+[8:5] IDENTIFIER -> 'a' (индекс в хеш-таблице: 97)
+[8:7] OPERATOR -> '-' (индекс в хеш-таблице: 45)
+[8:9] IDENTIFIER -> 'c' (индекс в хеш-таблице: 99)
+[8:11] OPERATOR -> '+' (индекс в хеш-таблице: 43)
+[8:13] INT_CONST -> '7' (индекс в хеш-таблице: 55)
+[9:1] KEYWORD -> 'END' (индекс в хеш-таблице: 749)
+[9:5] IDENTIFIER -> 'Demo' (индекс в хеш-таблице: 417)
+[10:1] EOF -> 'END_OF_FILE' (индекс в хеш-таблице: -)
+
+=== СИНТАКСИЧЕСКИЕ ОШИБКИ (1) ===
+Синтаксическая ошибка | строка 4, позиция 3 | Ожидалось: знак '='; найдено: целая константа 5
+    Восстановление: отсутствующий элемент (знак '=') вставлен в разбор; разбор продолжен с токена: целая константа 5 [4:3]
+
+=== ДЕРЕВО РАЗБОРА ===
+(в разборе были ошибки; что именно сделал анализатор - см. строки «Восстановление» выше.
+ В дереве: <ОШИБКА: ожидалось ...> - вставленный в разбор пропущенный элемент,
+ <ПРОПУЩЕНО: ...> - токены, пропущенные при восстановлении)
+Program
+├── Begin
+│   ├── KEYWORD: PROGRAM [1:1]
+│   └── Id
+│       └── IDENTIFIER: Demo [1:9]
+├── Descriptions
+│   ├── Descr
+│   │   ├── Type
+│   │   │   └── KEYWORD: INTEGER [2:1]
+│   │   └── VarList
+│   │       ├── Id
+│   │       │   └── IDENTIFIER: a [2:9]
+│   │       ├── DELIMITER: , [2:10]
+│   │       └── VarList
+│   │           ├── Id
+│   │           │   └── IDENTIFIER: b [2:12]
+│   │           ├── DELIMITER: , [2:13]
+│   │           └── VarList
+│   │               └── Id
+│   │                   └── IDENTIFIER: c [2:15]
+│   └── Descriptions
+│       └── Descr
+│           ├── Type
+│           │   └── KEYWORD: CHARACTER [3:1]
+│           └── VarList
+│               ├── Id
+│               │   └── IDENTIFIER: s [3:11]
+│               ├── DELIMITER: , [3:12]
+│               └── VarList
+│                   └── Id
+│                       └── IDENTIFIER: t [3:14]
+├── Operators
+│   ├── Op
+│   │   ├── Id
+│   │   │   └── IDENTIFIER: a [4:1]
+│   │   ├── <ОШИБКА: ожидалось знак '='> [4:3]
+│   │   └── NumExpr
+│   │       ├── SimpleNumExpr
+│   │       │   └── Const
+│   │       │       └── INT_CONST: 5 [4:3]
+│   │       ├── OPERATOR: + [4:5]
+│   │       └── NumExpr
+│   │           └── SimpleNumExpr
+│   │               ├── DELIMITER: ( [4:7]
+│   │               ├── NumExpr
+│   │               │   ├── SimpleNumExpr
+│   │               │   │   └── Id
+│   │               │   │       └── IDENTIFIER: b [4:8]
+│   │               │   ├── OPERATOR: - [4:10]
+│   │               │   └── NumExpr
+│   │               │       └── SimpleNumExpr
+│   │               │           └── Const
+│   │               │               └── INT_CONST: 12 [4:12]
+│   │               └── DELIMITER: ) [4:14]
+│   └── Operators
+│       ├── Op
+│       │   ├── Id
+│       │   │   └── IDENTIFIER: c [5:1]
+│       │   ├── OPERATOR: = [5:3]
+│       │   └── NumExpr
+│       │       └── SimpleNumExpr
+│       │           ├── DELIMITER: ( [5:5]
+│       │           ├── NumExpr
+│       │           │   ├── SimpleNumExpr
+│       │           │   │   ├── DELIMITER: ( [5:6]
+│       │           │   │   ├── NumExpr
+│       │           │   │   │   ├── SimpleNumExpr
+│       │           │   │   │   │   └── Id
+│       │           │   │   │   │       └── IDENTIFIER: a [5:7]
+│       │           │   │   │   ├── OPERATOR: + [5:9]
+│       │           │   │   │   └── NumExpr
+│       │           │   │   │       └── SimpleNumExpr
+│       │           │   │   │           └── Id
+│       │           │   │   │               └── IDENTIFIER: b [5:11]
+│       │           │   │   └── DELIMITER: ) [5:12]
+│       │           │   ├── OPERATOR: - [5:14]
+│       │           │   └── NumExpr
+│       │           │       └── SimpleNumExpr
+│       │           │           ├── DELIMITER: ( [5:16]
+│       │           │           ├── NumExpr
+│       │           │           │   ├── SimpleNumExpr
+│       │           │           │   │   └── Id
+│       │           │           │   │       └── IDENTIFIER: c [5:17]
+│       │           │           │   ├── OPERATOR: - [5:19]
+│       │           │           │   └── NumExpr
+│       │           │           │       └── SimpleNumExpr
+│       │           │           │           └── Const
+│       │           │           │               └── INT_CONST: 1 [5:21]
+│       │           │           └── DELIMITER: ) [5:22]
+│       │           └── DELIMITER: ) [5:23]
+│       └── Operators
+│           ├── Op
+│           │   ├── Id
+│           │   │   └── IDENTIFIER: s [6:1]
+│           │   ├── OPERATOR: = [6:3]
+│           │   └── StringExpr
+│           │       ├── SimpleStringExpr
+│           │       │   └── STRING_CONST: 'Hello1' [6:5]
+│           │       ├── OPERATOR: + [6:14]
+│           │       └── StringExpr
+│           │           └── SimpleStringExpr
+│           │               └── STRING_CONST: 'World' [6:16]
+│           └── Operators
+│               ├── Op
+│               │   ├── Id
+│               │   │   └── IDENTIFIER: t [7:1]
+│               │   ├── OPERATOR: = [7:3]
+│               │   └── StringExpr
+│               │       └── SimpleStringExpr
+│               │           └── STRING_CONST: 'x' [7:5]
+│               └── Operators
+│                   └── Op
+│                       ├── Id
+│                       │   └── IDENTIFIER: b [8:1]
+│                       ├── OPERATOR: = [8:3]
+│                       └── NumExpr
+│                           ├── SimpleNumExpr
+│                           │   └── Id
+│                           │       └── IDENTIFIER: a [8:5]
+│                           ├── OPERATOR: - [8:7]
+│                           └── NumExpr
+│                               ├── SimpleNumExpr
+│                               │   └── Id
+│                               │       └── IDENTIFIER: c [8:9]
+│                               ├── OPERATOR: + [8:11]
+│                               └── NumExpr
+│                                   └── SimpleNumExpr
+│                                       └── Const
+│                                           └── INT_CONST: 7 [8:13]
+└── End
+    ├── KEYWORD: END [9:1]
+    └── Id
+        └── IDENTIFIER: Demo [9:5]
+
+=== СЕМАНТИЧЕСКИЕ ОШИБКИ (0) ===
+Семантический анализ не выполнялся: во входном тексте есть лексические или синтаксические ошибки.
+
+=== ТАБЛИЦА ПЕРЕМЕННЫХ ===
+Не построена (см. выше).
+
+=== ПОСТФИКСНАЯ ЗАПИСЬ (ПОЛИЗ) ===
+Не построена: во входном тексте есть лексические или синтаксические ошибки.

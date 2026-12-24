@@ -1,0 +1,8 @@
+PROGRAM Demo
+INTEGER a, , b
+CHARACTER s
+a = 5 + (b - 3
+s = 'x' + 5
+c 7
+d =
+END Demo

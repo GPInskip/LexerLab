@@ -1,0 +1,12 @@
+PROGRAM Demo
+INTEGER a, b
+CHARACTER s
+a = 5 + (b - 12)
+s = 'Hello1' + 'World'
+x1 = 3
+y = 12ab @ 'bad str'
+z = 'unclosed
+w = 3.14
+q = ''
+program # a = 'a' + 'a'
+END Demo

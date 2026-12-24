@@ -1,0 +1,9 @@
+PROGRAM Demo
+INTEGER a, b, c
+CHARACTER s, t
+a 5 + (b - 12)
+c = ((a + b) - (c - 1))
+s = 'Hello1' + 'World'
+t = 'x'
+b = a - c + 7
+END Demo
